@@ -23,20 +23,20 @@ things I mentioned above and a few other bits and pieces.
 #### 🔥 Check out what I'm working on
 
 
-- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (today)
-- [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (1 day ago)
-- [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (6 days ago)
+- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (1 day ago)
+- [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (3 days ago)
+- [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (1 week ago)
 - [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) - Kubernetes operator for Apache ZooKeeper. Deploy and run ZooKeeper ensembles with the Stackable Data Platform (SDP). (1 week ago)
 - [stackabletech/commons-operator](https://github.com/stackabletech/commons-operator) - Kubernetes operator for common resources shared across the Stackable Data Platform (SDP). (1 week ago)
 
 #### 🧪 Latest PRs
 
 
-- [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (today)
-- [feat(method): Add is_well_known function](https://github.com/hyperium/http/pull/895) on [hyperium/http](https://github.com/hyperium/http) (today)
-- [chore(interu): Bump Rust dependencies](https://github.com/stackabletech/actions/pull/157) on [stackabletech/actions](https://github.com/stackabletech/actions) (5 days ago)
-- [feat: Add build-rust-binary action](https://github.com/stackabletech/actions/pull/156) on [stackabletech/actions](https://github.com/stackabletech/actions) (5 days ago)
-- [chore: Add release branches to the playbooks for release 26.11](https://github.com/stackabletech/documentation/pull/998) on [stackabletech/documentation](https://github.com/stackabletech/documentation) (5 days ago)
+- [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (2 days ago)
+- [feat(method): Add is_well_known function](https://github.com/hyperium/http/pull/895) on [hyperium/http](https://github.com/hyperium/http) (2 days ago)
+- [chore(interu): Bump Rust dependencies](https://github.com/stackabletech/actions/pull/157) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
+- [feat: Add build-rust-binary action](https://github.com/stackabletech/actions/pull/156) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
+- [chore: Add release branches to the playbooks for release 26.11](https://github.com/stackabletech/documentation/pull/998) on [stackabletech/documentation](https://github.com/stackabletech/documentation) (1 week ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
