@@ -23,8 +23,8 @@ things I mentioned above and a few other bits and pieces.
 #### 🔥 Check out what I'm working on
 
 
-- [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (1 day ago)
-- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (5 days ago)
+- [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (2 days ago)
+- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (6 days ago)
 - [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (1 week ago)
 - [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (1 week ago)
 - [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) - Kubernetes operator for the Open Policy Agent (OPA). Deploy and run OPA for authorization with the Stackable Data Platform (SDP). (2 weeks ago)
@@ -32,8 +32,8 @@ things I mentioned above and a few other bits and pieces.
 #### 🧪 Latest PRs
 
 
-- [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (6 days ago)
-- [feat(method): Add is_well_known function](https://github.com/hyperium/http/pull/895) on [hyperium/http](https://github.com/hyperium/http) (6 days ago)
+- [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
+- [feat(method): Add is_well_known function](https://github.com/hyperium/http/pull/895) on [hyperium/http](https://github.com/hyperium/http) (1 week ago)
 - [chore(interu): Bump Rust dependencies](https://github.com/stackabletech/actions/pull/157) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
 - [feat: Add build-rust-binary action](https://github.com/stackabletech/actions/pull/156) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
 - [chore: Add release branches to the playbooks for release 26.11](https://github.com/stackabletech/documentation/pull/998) on [stackabletech/documentation](https://github.com/stackabletech/documentation) (1 week ago)
