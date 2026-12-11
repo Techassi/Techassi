@@ -23,7 +23,7 @@ things I mentioned above and a few other bits and pieces.
 #### 🔥 Check out what I'm working on
 
 
-- [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (3 days ago)
+- [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (4 days ago)
 - [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (1 week ago)
 - [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (1 week ago)
 - [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (2 weeks ago)
@@ -32,11 +32,11 @@ things I mentioned above and a few other bits and pieces.
 #### 🧪 Latest PRs
 
 
-- [fix: Keep S3 credentials out of container logs](https://github.com/stackabletech/spark-k8s-operator/pull/821) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (today)
-- [fix: Keep the Airflow admin password out of container logs](https://github.com/stackabletech/airflow-operator/pull/907) on [stackabletech/airflow-operator](https://github.com/stackabletech/airflow-operator) (today)
+- [fix: Keep S3 credentials out of container logs](https://github.com/stackabletech/spark-k8s-operator/pull/821) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (1 day ago)
+- [fix: Keep the Airflow admin password out of container logs](https://github.com/stackabletech/airflow-operator/pull/907) on [stackabletech/airflow-operator](https://github.com/stackabletech/airflow-operator) (1 day ago)
 - [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
 - [feat(method): Add is_well_known function](https://github.com/hyperium/http/pull/895) on [hyperium/http](https://github.com/hyperium/http) (1 week ago)
-- [chore(interu): Bump Rust dependencies](https://github.com/stackabletech/actions/pull/157) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
+- [chore(interu): Bump Rust dependencies](https://github.com/stackabletech/actions/pull/157) on [stackabletech/actions](https://github.com/stackabletech/actions) (2 weeks ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
