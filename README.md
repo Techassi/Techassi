@@ -25,18 +25,18 @@ things I mentioned above and a few other bits and pieces.
 
 - [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (1 week ago)
 - [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (1 week ago)
-- [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (1 week ago)
+- [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (2 weeks ago)
 - [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (2 weeks ago)
-- [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) - Kubernetes operator for the Open Policy Agent (OPA). Deploy and run OPA for authorization with the Stackable Data Platform (SDP). (2 weeks ago)
+- [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) - Kubernetes operator for Apache ZooKeeper. Deploy and run ZooKeeper ensembles with the Stackable Data Platform (SDP). (3 weeks ago)
 
 #### 🧪 Latest PRs
 
 
-- [fix: Encode user ids and names as single URL path segments in UIF](https://github.com/stackabletech/opa-operator/pull/923) on [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) (today)
-- [fix: Keep S3 credentials out of container logs](https://github.com/stackabletech/spark-k8s-operator/pull/821) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (4 days ago)
-- [fix: Keep the Airflow admin password out of container logs](https://github.com/stackabletech/airflow-operator/pull/907) on [stackabletech/airflow-operator](https://github.com/stackabletech/airflow-operator) (4 days ago)
+- [fix(airflow): Fixes scheduler crashloops when using KubernetesExecutor](https://github.com/stackabletech/docker-images/pull/1772) on [stackabletech/docker-images](https://github.com/stackabletech/docker-images) (today)
+- [fix: Encode user ids and names as single URL path segments in UIF](https://github.com/stackabletech/opa-operator/pull/923) on [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) (1 day ago)
+- [fix: Keep S3 credentials out of container logs](https://github.com/stackabletech/spark-k8s-operator/pull/821) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (5 days ago)
+- [fix: Keep the Airflow admin password out of container logs](https://github.com/stackabletech/airflow-operator/pull/907) on [stackabletech/airflow-operator](https://github.com/stackabletech/airflow-operator) (5 days ago)
 - [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
-- [feat(method): Add is_well_known function](https://github.com/hyperium/http/pull/895) on [hyperium/http](https://github.com/hyperium/http) (1 week ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
