@@ -32,11 +32,11 @@ things I mentioned above and a few other bits and pieces.
 #### 🧪 Latest PRs
 
 
-- [fix(airflow): Fixes scheduler crashloops when using KubernetesExecutor](https://github.com/stackabletech/docker-images/pull/1772) on [stackabletech/docker-images](https://github.com/stackabletech/docker-images) (today)
-- [fix: Encode user ids and names as single URL path segments in UIF](https://github.com/stackabletech/opa-operator/pull/923) on [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) (1 day ago)
-- [fix: Keep S3 credentials out of container logs](https://github.com/stackabletech/spark-k8s-operator/pull/821) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (5 days ago)
-- [fix: Keep the Airflow admin password out of container logs](https://github.com/stackabletech/airflow-operator/pull/907) on [stackabletech/airflow-operator](https://github.com/stackabletech/airflow-operator) (5 days ago)
-- [chore: Bump actions](https://github.com/stackabletech/actions/pull/158) on [stackabletech/actions](https://github.com/stackabletech/actions) (1 week ago)
+- [chore: Release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1122) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (today)
+- [chore: Release 26.7.1](https://github.com/stackabletech/trino-operator/pull/988) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (today)
+- [chore: Release 26.7.1](https://github.com/stackabletech/superset-operator/pull/821) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (today)
+- [chore: Release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/824) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (today)
+- [chore: Release 26.7.1](https://github.com/stackabletech/secret-operator/pull/790) on [stackabletech/secret-operator](https://github.com/stackabletech/secret-operator) (today)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
