@@ -24,19 +24,19 @@ things I mentioned above and a few other bits and pieces.
 
 
 - [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (1 week ago)
-- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (1 week ago)
+- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (2 weeks ago)
 - [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (2 weeks ago)
-- [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (2 weeks ago)
+- [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (3 weeks ago)
 - [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) - Kubernetes operator for Apache ZooKeeper. Deploy and run ZooKeeper ensembles with the Stackable Data Platform (SDP). (3 weeks ago)
 
 #### 🧪 Latest PRs
 
 
-- [chore: Release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1122) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (today)
-- [chore: Release 26.7.1](https://github.com/stackabletech/trino-operator/pull/988) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (today)
-- [chore: Release 26.7.1](https://github.com/stackabletech/superset-operator/pull/821) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (today)
-- [chore: Release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/824) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (today)
-- [chore: Release 26.7.1](https://github.com/stackabletech/secret-operator/pull/790) on [stackabletech/secret-operator](https://github.com/stackabletech/secret-operator) (today)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (1 day ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (1 day ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (1 day ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (1 day ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/secret-operator/pull/792) on [stackabletech/secret-operator](https://github.com/stackabletech/secret-operator) (1 day ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
