@@ -23,20 +23,20 @@ things I mentioned above and a few other bits and pieces.
 #### 🔥 Check out what I'm working on
 
 
+- [stackabletech/airflow-operator](https://github.com/stackabletech/airflow-operator) - Kubernetes operator for Apache Airflow. Deploy and run Airflow with the Stackable Data Platform (SDP). (1 day ago)
+- [stackabletech/commons-operator](https://github.com/stackabletech/commons-operator) - Kubernetes operator for common resources shared across the Stackable Data Platform (SDP). (1 day ago)
+- [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (1 day ago)
+- [stackabletech/druid-operator](https://github.com/stackabletech/druid-operator) - Kubernetes operator for Apache Druid. Deploy and run Druid clusters with the Stackable Data Platform (SDP). (1 day ago)
 - [stackabletech/operator-rs](https://github.com/stackabletech/operator-rs) - A collection of crates to make implementing Kubernetes operators easier (1 week ago)
-- [stackabletech/actions](https://github.com/stackabletech/actions) - A collection of GitHub Actions used across Stackable repositories (2 weeks ago)
-- [stackabletech/documentation](https://github.com/stackabletech/documentation) - Stackable&#39;s central documentation repository built on Antora (2 weeks ago)
-- [stackabletech/docker-images](https://github.com/stackabletech/docker-images) - Product images for the Stackable Data Platform (3 weeks ago)
-- [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) - Kubernetes operator for Apache ZooKeeper. Deploy and run ZooKeeper ensembles with the Stackable Data Platform (SDP). (3 weeks ago)
 
 #### 🧪 Latest PRs
 
 
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (1 day ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (1 day ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (1 day ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (1 day ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/secret-operator/pull/792) on [stackabletech/secret-operator](https://github.com/stackabletech/secret-operator) (1 day ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (2 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (2 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (2 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (2 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/secret-operator/pull/792) on [stackabletech/secret-operator](https://github.com/stackabletech/secret-operator) (2 days ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
