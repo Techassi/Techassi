@@ -23,20 +23,20 @@ things I mentioned above and a few other bits and pieces.
 #### 🔥 Check out what I'm working on
 
 
-- [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) - Kubernetes operator for Apache Spark. Run Spark applications on Kubernetes with the Stackable Data Platform (SDP). (1 day ago)
-- [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) - Kubernetes operator for Trino. Deploy and run Trino coordinators and workers with the Stackable Data Platform (SDP). (1 day ago)
-- [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) - Kubernetes operator for the Open Policy Agent (OPA). Deploy and run OPA for authorization with the Stackable Data Platform (SDP). (1 day ago)
-- [stackabletech/hbase-operator](https://github.com/stackabletech/hbase-operator) - Kubernetes operator for Apache HBase. Deploy and run HBase masters and region servers with the Stackable Data Platform (SDP). (1 day ago)
-- [stackabletech/opensearch-operator](https://github.com/stackabletech/opensearch-operator) - Kubernetes operator for OpenSearch. Deploy and run OpenSearch clusters with the Stackable Data Platform (SDP). (1 day ago)
+- [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) - Kubernetes operator for Apache Spark. Run Spark applications on Kubernetes with the Stackable Data Platform (SDP). (2 days ago)
+- [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) - Kubernetes operator for Trino. Deploy and run Trino coordinators and workers with the Stackable Data Platform (SDP). (2 days ago)
+- [stackabletech/opa-operator](https://github.com/stackabletech/opa-operator) - Kubernetes operator for the Open Policy Agent (OPA). Deploy and run OPA for authorization with the Stackable Data Platform (SDP). (2 days ago)
+- [stackabletech/hbase-operator](https://github.com/stackabletech/hbase-operator) - Kubernetes operator for Apache HBase. Deploy and run HBase masters and region servers with the Stackable Data Platform (SDP). (2 days ago)
+- [stackabletech/opensearch-operator](https://github.com/stackabletech/opensearch-operator) - Kubernetes operator for OpenSearch. Deploy and run OpenSearch clusters with the Stackable Data Platform (SDP). (2 days ago)
 
 #### 🧪 Latest PRs
 
 
-- [docs: Add 26.7.1 release notes](https://github.com/stackabletech/documentation/pull/1009) on [stackabletech/documentation](https://github.com/stackabletech/documentation) (1 day ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (3 days ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (3 days ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (3 days ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (3 days ago)
+- [docs: Add 26.7.1 release notes](https://github.com/stackabletech/documentation/pull/1009) on [stackabletech/documentation](https://github.com/stackabletech/documentation) (2 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (4 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (4 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (4 days ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (4 days ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
