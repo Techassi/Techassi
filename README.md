@@ -33,10 +33,10 @@ things I mentioned above and a few other bits and pieces.
 
 
 - [docs: Add 26.7.1 release notes](https://github.com/stackabletech/documentation/pull/1009) on [stackabletech/documentation](https://github.com/stackabletech/documentation) (1 week ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (1 week ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (1 week ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (1 week ago)
-- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (1 week ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/zookeeper-operator/pull/1123) on [stackabletech/zookeeper-operator](https://github.com/stackabletech/zookeeper-operator) (2 weeks ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/trino-operator/pull/991) on [stackabletech/trino-operator](https://github.com/stackabletech/trino-operator) (2 weeks ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/superset-operator/pull/822) on [stackabletech/superset-operator](https://github.com/stackabletech/superset-operator) (2 weeks ago)
+- [chore: Update changelog from release 26.7.1](https://github.com/stackabletech/spark-k8s-operator/pull/825) on [stackabletech/spark-k8s-operator](https://github.com/stackabletech/spark-k8s-operator) (2 weeks ago)
 
 #### 📜 My recent blog posts - [Source](https://github.com/Techassi/page)
 
